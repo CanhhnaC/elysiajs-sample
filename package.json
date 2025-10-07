@@ -1,0 +1,26 @@
+{
+  "name": "learn-elysia",
+  "version": "1.0.50",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "format": "prettier --write src",
+    "build": " bun build --compile --minify-whitespacse --minify-syntax --target bun --bytecode --outfile server ./src/index.ts"
+  },
+  "dependencies": {
+    "@elysiajs/openapi": "^1.4.11",
+    "@libsql/client": "^0.15.15",
+    "better-auth": "^1.3.26",
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.44.6",
+    "elysia": "latest"
+  },
+  "devDependencies": {
+    "@ianvs/prettier-plugin-sort-imports": "^4.7.0",
+    "@types/better-sqlite3": "^7.6.13",
+    "better-sqlite3": "^12.4.1",
+    "bun-types": "^1.2.23",
+    "drizzle-kit": "^0.31.5",
+    "prettier": "^3.6.2"
+  },
+  "module": "src/index.js"
+}
